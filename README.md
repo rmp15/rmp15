@@ -2,3 +2,4 @@
 
 ![](banner/sparklabnycbanner.jpg)
 
+Visit our lab page [here](https://github.com/sparklabnyc)! 
