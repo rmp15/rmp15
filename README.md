@@ -2,4 +2,3 @@
 
 ![](banner/banner.jpg)
 
-Assistant professor, Columbia University. PI of SPARK Lab NYC.
